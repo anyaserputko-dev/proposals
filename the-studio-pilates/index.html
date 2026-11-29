@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&family=Lobster&display=swap" rel="stylesheet">
 <style>
-:root{--oat:#EEE2D9;--cream:#FFFAF2;--coffee:#28200E;--cherry:#E8581B;--rust:#9F543F;--sea:#006976;--sun:#F2A408;--muted:#5a4a3a;--line:#d9c8b9}
+:root{--oat:#EEE2D9;--cream:#FFFAF2;--coffee:#28200E;--cherry:#E8581B;--rust:#9F543F;--sea:#006976;--sun:#F2A408;--muted:#5a4a3a;--line:#d9c8b9;--brand:#E8581B;--pinfont:'DM Sans',Arial,sans-serif}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{background:var(--oat);color:var(--coffee);font-family:'DM Sans',Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -23,15 +23,16 @@ a{color:var(--sea)}
 .top .pill{background:var(--sun);color:var(--coffee);padding:7px 12px}
 .stripe{height:6px;background:var(--cherry)}
 .hero{padding:56px 0 40px;position:relative}
-.hero .grid{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end}
+.hero .grid{display:grid;grid-template-columns:1fr 280px;gap:56px;align-items:center}
 .hero .kick{color:var(--coffee)}
 .hero .kick b{color:var(--sea)}
 .hero .serif{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:clamp(34px,5vw,54px);line-height:1;margin:22px 0 4px}
 .hero h1{font-family:'Archivo Black',Arial Black,sans-serif;font-weight:400;color:var(--cherry);font-size:clamp(50px,10.5vw,118px);line-height:.92;letter-spacing:-.02em;margin:0;text-transform:uppercase}
 .hero .by{margin-top:18px;color:var(--muted)}
-.badge{width:150px;height:150px;border-radius:50%;background:var(--sun);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);margin-left:auto}
-.badge .lab{font-size:9px}
-.badge .scr{font-family:Lobster,cursive;color:var(--rust);font-size:30px;line-height:1.05;margin:2px 0}
+.hero .pos{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.25;color:var(--sea);margin-top:18px}
+.phone{border:9px solid var(--coffee);border-radius:40px;overflow:hidden;background:#fff;box-shadow:12px 12px 0 var(--sun)}
+.phone img{display:block;width:100%;height:auto}
+.short .lab{font-family:'DM Sans',Arial,sans-serif;font-style:normal;color:var(--sea);margin-bottom:12px}
 .short{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:21px;line-height:1.4}
 .short p{margin:0 0 12px}
 .sec{padding:30px 0 64px}
@@ -69,6 +70,14 @@ a.shot img{display:block;width:100%;height:auto}
   .mk-row.swipe a{flex:0 0 78%;scroll-snap-align:start}
 }
 
+
+.mkw{position:relative}
+.pin{position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;font-family:var(--pinfont);font-size:12px;font-weight:700;line-height:20px;text-align:center;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.28);pointer-events:none}
+.chg{list-style:none;padding:0;margin:22px 0 0;max-width:780px}
+.chg li{display:flex;gap:12px;align-items:baseline;padding:6px 0}
+.chg .n{flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-family:var(--pinfont);font-size:11px;font-weight:700;line-height:22px;text-align:center;transform:translateY(-1px)}
+@media (max-width:700px){.pin{width:22px;height:22px;line-height:18px;font-size:11px}}
+
 .offer{background:var(--sea);color:var(--cream);padding:60px 0}
 .offer h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(30px,4.2vw,44px);margin:0 0 18px}
 .offer h2 i{color:var(--sun)}
@@ -88,8 +97,7 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
   .wrap{padding:0 16px}
   .hero{padding:36px 0 26px}
   .hero .grid{grid-template-columns:1fr;gap:26px}
-  .badge{width:120px;height:120px;margin:0}
-  .badge .scr{font-size:24px}
+  .phone{width:230px;margin:6px auto 0;border-width:8px;border-radius:34px}
   .short{font-size:19px}
   .pair{padding:18px 14px}
   .duo{grid-template-columns:1fr;gap:18px}
@@ -111,15 +119,15 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
       <div class="kick lab">The Studio Pilates · <b>Atlanta</b></div>
       <div class="serif">Instagram ideas for</div>
       <h1>The Studio.</h1>
+      <div class="pos">How Instagram can bring you more clients</div>
       <div class="by lab">Prepared by Anna Serputko, November 29, 2026</div>
     </div>
-    <div>
-      <div class="badge"><span class="lab">In short</span><span class="scr">3 things</span><span class="lab">to tune</span></div>
-    </div>
+    <div class="phone"><img src="img/f_head_now.jpg" alt="The Studio Pilates Instagram profile today"></div>
   </div>
 </header>
 
 <div class="wrap short">
+  <div class="lab">In short</div>
   <p>Reels get your biggest response, 131 to 276 likes against 11 to 69 for photos, yet only 3 of the last 12 posts are Reels.</p>
   <p>A first-timer finds no clear start: no booking line in the bio, nothing pinned, no category.</p>
   <p>Highlights open with Events and Halloween Week, not with how to try a class.</p>
@@ -128,34 +136,18 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
 <section class="sec">
   <div class="wrap">
     <h2>Now <i>and</i> could be</h2>
-    <p class="sub">Your real profile, with one change in each pair.</p>
+    <p class="sub">Your real profile, as it is now and as it could be.</p>
 
-    <div class="pair">
-      <div class="phead"><span class="track lab">Track 01</span><h3>A first step in the bio</h3></div>
+    <div class="pair head">
+      <div class="phead"><span class="track lab">Track 01</span><h3>A header made for first-timers</h3></div>
       <div class="duo">
-        <figure><span class="side lab">Now</span><a class="shot" href="img/f_bio_now.jpg" target="_blank"><img src="img/c_bio_now.jpg" alt="Now: current bio" loading="lazy"></a></figure>
-        <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_bio_could.jpg" target="_blank"><img src="img/c_bio_could.jpg" alt="Could be: bio with a book your first class line" loading="lazy"></a></figure>
+        <figure><span class="side lab">Now</span><a class="shot" href="img/f_head_now.jpg" target="_blank"><img src="img/c_head_now.jpg" alt="Now: current profile header" loading="lazy"></a></figure>
+        <figure><span class="side lab cb">Could be</span><div class="mkw"><a class="shot" href="img/f_head_could.jpg" target="_blank"><img src="img/c_head_could.jpg" alt="Could be: header with category, a first class line and a booking link" loading="lazy"></a><span class="pin" style="left:31.03%;top:50.64%">1</span><span class="pin" style="left:64.1%;top:81.01%">2</span><span class="pin" style="left:93.85%;top:87.98%">3</span></div></figure>
       </div>
-      <p class="note">The bio says what and where, but not what a newcomer should do next. One line points to booking.</p>
+      <ol class="chg"><li><span class="n">1</span>The "Pilates Studio" category says what you are at a glance.</li><li><span class="n">2</span>A "New here? Book your first class" line gives first-timers a next step.</li><li><span class="n">3</span>The first link opens class booking instead of the home page.</li></ol>
     </div>
     <div class="pair">
-      <div class="phead"><span class="track lab">Track 02</span><h3>A category under your name</h3></div>
-      <div class="duo">
-        <figure><span class="side lab">Now</span><a class="shot" href="img/f_cat_now.jpg" target="_blank"><img src="img/c_cat_now.jpg" alt="Now: no category" loading="lazy"></a></figure>
-        <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_cat_could.jpg" target="_blank"><img src="img/c_cat_could.jpg" alt="Could be: Pilates Studio category" loading="lazy"></a></figure>
-      </div>
-      <p class="note">The profile shows no category. "Pilates Studio" tells a visitor what you are at a glance.</p>
-    </div>
-    <div class="pair">
-      <div class="phead"><span class="track lab">Track 03</span><h3>A link titled for newcomers</h3></div>
-      <div class="duo">
-        <figure><span class="side lab">Now</span><a class="shot" href="img/f_links_now.jpg" target="_blank"><img src="img/c_links_now.jpg" alt="Now: current links" loading="lazy"></a></figure>
-        <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_links_could.jpg" target="_blank"><img src="img/c_links_could.jpg" alt="Could be: first link titled Book your first class" loading="lazy"></a></figure>
-      </div>
-      <p class="note">The first link is titled with the domain. "Book your first class" says what happens on tap.</p>
-    </div>
-    <div class="pair">
-      <div class="phead"><span class="track lab">Track 04</span><h3>Highlights that start with New here?</h3></div>
+      <div class="phead"><span class="track lab">Track 02</span><h3>Highlights that start with New here?</h3></div>
       <div class="duo">
         <figure><span class="side lab">Now</span><a class="shot" href="img/f_hl_now.jpg" target="_blank"><img src="img/c_hl_now.jpg" alt="Now: current highlights" loading="lazy"></a></figure>
         <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_hl_could.jpg" target="_blank"><img src="img/c_hl_could.jpg" alt="Could be: highlights starting with New here and Pricing" loading="lazy"></a></figure>
@@ -163,7 +155,7 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
       <p class="note">Your record covers stay. The first two circles answer what a first-timer asks before booking.</p>
     </div>
     <div class="pair">
-      <div class="phead"><span class="track lab">Track 05</span><h3>Three pins that welcome newcomers</h3></div>
+      <div class="phead"><span class="track lab">Track 03</span><h3>Three pins that welcome newcomers</h3></div>
       <div class="duo">
         <figure><span class="side lab">Now</span><a class="shot" href="img/f_pins_now.jpg" target="_blank"><img src="img/c_pins_now.jpg" alt="Now: no pinned posts" loading="lazy"></a></figure>
         <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_pins_could.jpg" target="_blank"><img src="img/c_pins_could.jpg" alt="Could be: three pinned posts" loading="lazy"></a></figure>
@@ -171,7 +163,7 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
       <p class="note">Nothing is pinned, so the first row changes with every sale. Pin the half levels explainer, the $15 Same-Day Pass and the founder story.</p>
     </div>
     <div class="pair">
-      <div class="phead"><span class="track lab">Track 06</span><h3>An invite at the end of community posts</h3></div>
+      <div class="phead"><span class="track lab">Track 04</span><h3>An invite at the end of community posts</h3></div>
       <div class="duo">
         <figure><span class="side lab">Now</span><a class="shot" href="img/f_cap_now.jpg" target="_blank"><img src="img/c_cap_now.jpg" alt="Now: current caption" loading="lazy"></a></figure>
         <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_cap_could.jpg" target="_blank"><img src="img/c_cap_could.jpg" alt="Could be: caption with an invite" loading="lazy"></a></figure>
@@ -179,7 +171,7 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
       <p class="note">Community posts make people want to join, then end. One line in your own voice shows them how.</p>
     </div>
     <div class="pair">
-      <div class="phead"><span class="track lab">Track 07</span><h3>Tag the studio on every post</h3></div>
+      <div class="phead"><span class="track lab">Track 05</span><h3>Tag the studio on every post</h3></div>
       <div class="duo">
         <figure><span class="side lab">Now</span><a class="shot" href="img/f_geo_now.jpg" target="_blank"><img src="img/c_geo_now.jpg" alt="Now: post without a location" loading="lazy"></a></figure>
         <figure><span class="side lab cb">Could be</span><a class="shot" href="img/f_geo_could.jpg" target="_blank"><img src="img/c_geo_could.jpg" alt="Could be: post tagged The Studio Pilates" loading="lazy"></a></figure>
@@ -222,8 +214,8 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
 </section>
 <section class="offer">
   <div class="wrap">
-    <h2>What I <i>can do for you</i></h2>
-    <ul class="svc"><li><b>Full Instagram management</b><span>Strategy, content plan, Reels from script to edit, Stories, captions and a monthly report.</span></li><li><b>Growth</b><span>Full management plus Meta ads.</span></li><li><b>Instagram audit and strategy</b><span>A clear plan for what to post and why.</span></li><li><b>Launch sprint</b><span>Strategy, a profile makeover and a first-month plan.</span></li><li><b>Reels editing</b><span>Your footage, edited into finished Reels.</span></li></ul>
+    <h2>What I can do for you: <i>more clients through social media</i></h2>
+    <ul class="svc"><li><b>Client acquisition through social media</b><span>Full Instagram management, from strategy and Reels to Stories, captions and a monthly report.</span></li><li><b>Growth</b><span>Client acquisition plus Meta ads.</span></li><li><b>Instagram audit and strategy</b><span>A clear plan for what to post and why.</span></li><li><b>Launch sprint</b><span>Strategy, a profile makeover and a first-month plan.</span></li><li><b>Reels editing</b><span>Your footage, edited into finished Reels.</span></li></ul>
     <p class="pl">I'll send pricing options that fit your goals once I hear from you.</p>
   </div>
 </section>
@@ -231,13 +223,13 @@ footer{background:var(--coffee);color:var(--oat);text-align:center;padding:22px 
 <section class="cta">
   <div class="wrap">
     <h2>Next <i>step</i></h2>
-    <p>I'm Anna, a social media manager from Ukraine with 3+ years of running Instagram for clinics, beauty and e-commerce brands. I work remotely.</p>
+    <p>I'm Anna from Ukraine. I help businesses get more clients through social media and have run Instagram for clinics, beauty and e-commerce brands for 3+ years. I work remotely.</p>
     <p>Reply to this email and I'll send you a plan for your first month.</p>
     <a class="btn lab" href="https://anyaserputko-dev.github.io/cv/portfolio-en.pdf" target="_blank">See my portfolio</a>
   </div>
 </section>
 
-<footer><span class="lab">Anna Serputko, social media manager</span></footer>
+<footer><span class="lab">Anna Serputko, client acquisition through social media</span></footer>
 
 </body>
 </html>
