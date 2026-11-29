@@ -24,6 +24,16 @@ figure:last-child figcaption{color:var(--ink);font-weight:600}
 .shot{display:block;width:100%;padding:0;border:1px solid var(--frame);border-radius:22px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:var(--shadow)}
 .shot img{display:block;width:100%;height:auto}
 .note{margin:14px 0 0;max-width:720px;color:var(--ink2)}
+.shot{position:relative}
+.shot.gut{padding-left:30px}
+.mark{position:absolute;left:5px;width:21px;height:21px;margin-top:-10.5px;border-radius:50%;background:var(--mark);color:var(--mark-ink);font:600 12px/21px var(--sans);text-align:center}
+.marklist{list-style:none;margin:16px 0 0;padding:0;max-width:720px;color:var(--ink2)}
+.marklist li{display:flex;gap:12px;align-items:baseline;padding:6px 0}
+.li-n{flex:0 0 21px;height:21px;border-radius:50%;background:var(--mark);color:var(--mark-ink);font:600 12px/21px var(--sans);text-align:center}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:48px;align-items:center}
+.phone{width:264px;border-radius:38px;border:8px solid #151515;overflow:hidden;background:#fff;box-shadow:0 32px 60px -30px rgba(0,0,0,.5)}
+.phone img{display:block;width:100%;height:auto}
+.sub{font-size:21px;line-height:1.35;margin:0 0 18px}
 .offer{border-radius:var(--r);padding:44px 40px;margin:8px 0 0;background:var(--offer-bg);color:var(--offer-ink)}
 .offer ul{margin:0;padding:0;list-style:none}
 .offer li{padding:14px 0;border-bottom:1px solid var(--offer-line);display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:4px 28px}
@@ -50,6 +60,9 @@ dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-
  .phones{grid-template-columns:1fr;gap:18px}
  .short h2,.offer h2,.pairs-h{font-size:25px}
  .offer{padding:32px 22px}.offer li{grid-template-columns:1fr}
+ .hero{grid-template-columns:1fr;gap:28px}
+ .phone{width:232px;margin:0 auto;border-radius:34px;border-width:7px}
+ .sub{font-size:18px}
  .mk-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 10px;-webkit-overflow-scrolling:touch}
  .mk-row .tile{flex:0 0 78%;scroll-snap-align:center}
  .mk-row.st .tile{flex-basis:66%}
@@ -58,84 +71,62 @@ dialog button{position:absolute;top:8px;right:8px;width:40px;height:40px;border-
 
 :root{--bg:#f0ede6;--ink:#2e2621;--ink2:#4f453e;--muted:#7a6e64;--line:#d9d2c6;--accent:#2e2621;--frame:#d6cfc3;--shadow:0 18px 40px -26px rgba(46,38,33,.45);
 --sans:"Figtree",Arial,sans-serif;--display:"Newsreader",Georgia,serif;--dw:300;--dls:-.005em;--dtt:none;--r:2px;--btn:#2e2621;--btn-ink:#f0ede6;--btnr:999px;
---offer-bg:#2e2621;--offer-ink:#f0ede6;--offer-line:rgba(240,237,230,.18)}
+--offer-bg:#2e2621;--offer-ink:#f0ede6;--offer-line:rgba(240,237,230,.18);--mark:#2e2621;--mark-ink:#f0ede6}
 .top{background:#2e2621;color:#f0ede6;padding:40px 0 64px}
 .top .row{display:flex;justify-content:space-between;align-items:flex-start}
-.top img{width:58px;height:auto}
+.top .row img{width:58px;height:auto}
 .top .name{font-family:"Figtree",sans-serif;font-size:12px;letter-spacing:.32em;text-transform:uppercase;opacity:.8;margin-top:10px}
-.top h1{font-family:"Newsreader",Georgia,serif;font-weight:300;font-size:58px;line-height:1.03;letter-spacing:-.01em;margin:80px 0 20px;max-width:720px}
+.top h1{font-family:"Newsreader",Georgia,serif;font-weight:300;font-size:58px;line-height:1.03;letter-spacing:-.01em;margin:64px 0 18px;max-width:720px}
+.top .sub{opacity:.9}
+.top .phone{box-shadow:0 0 0 1px rgba(240,237,230,.22),0 32px 60px -30px rgba(0,0,0,.6)}
 .top h1 em{font-style:italic}
 .by{font-size:12px;letter-spacing:.26em;text-transform:uppercase;opacity:.72;margin:0}
 .short li:before{width:7px;height:7px;top:25px;background:transparent;border:1px solid #2e2621}
-@media (max-width:699px){.top h1{font-size:38px;margin-top:52px}.top img{width:46px}}
+@media (max-width:699px){.top h1{font-size:38px;margin-top:44px}.top .row img{width:46px}}
 </style></head>
 <body>
-<header class="top"><div class="wrap">
+<header class="top"><div class="wrap hero"><div>
 <div class="row"><img src="img/logo.svg" alt="Studio Skey logo"><span class="name">Studio Skey</span></div>
 <h1>Instagram ideas for <em>Studio Skey</em></h1>
-<p class="by">Prepared by Anna Serputko, 29 November 2026</p></div></header>
+<p class="sub">How Instagram can bring you more clients</p>
+<p class="by">Prepared by Anna Serputko, 29 November 2026</p></div>
+<div class="phone"><img src="img/profile.jpg" alt="The studio.skey Instagram profile today"></div></div></header>
 <main class="wrap">
 <section class="short"><h2>In short</h2><ul><li>The grid looks like a magazine, but never says how to start a project.</li><li>The first highlights are project numbers; the process ones come last.</li><li>No Reels in the last 12 posts, the format built to reach new people.</li></ul></section>
 <h2 class="pairs-h">Now and could be</h2>
 
 <section class="pair">
-  <h3><span class="num">01</span>One line on how to start</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p1_now_full.jpg" aria-label="Open full screen: now"><img src="img/p1_now.jpg" alt="Current bio of studio.skey" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p1_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p1_could.jpg" alt="Same bio with a London and enquiries line" loading="lazy"></button></figure>
-  </div>
-  <p class="note">Your press line already builds trust. One more line tells a homeowner where you are and how to enquire.</p>
+  <h3><span class="num">01</span>One header, two small fixes</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot gut" data-full="img/h_now_full.jpg" aria-label="Open full screen: now"><img src="img/h_now.jpg" alt="Current profile header of studio.skey" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot gut" data-full="img/h_could_full.jpg" aria-label="Open full screen: could be"><img src="img/h_could.jpg" alt="The same header with both changes" loading="lazy"><span class="mark" style="top:68.2%">1</span><span class="mark" style="top:86.7%">2</span></button></figure></div>
+  <ol class="marklist"><li><span class="li-n">1</span>Where you are and how to start a project.</li><li><span class="li-n">2</span>The link titled &ldquo;Enquire about a project&rdquo;, a clear next step.</li></ol>
 </section>
 <section class="pair">
-  <h3><span class="num">02</span>Give the link a name</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p2_now_full.jpg" aria-label="Open full screen: now"><img src="img/p2_now.jpg" alt="Bio link shown as www.studioskey.com" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p2_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p2_could.jpg" alt="Bio link titled Enquire about a project" loading="lazy"></button></figure>
-  </div>
-  <p class="note">Instagram lets you title each bio link. &ldquo;Enquire about a project&rdquo; is the same link with a clear next step.</p>
-</section>
-<section class="pair">
-  <h3><span class="num">03</span>Lead with how you work</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p3_now_full.jpg" aria-label="Open full screen: now"><img src="img/p3_now.jpg" alt="Highlights starting with project numbers" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p3_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p3_could.jpg" alt="Highlights starting with before and after, schemes, site, joinery, press" loading="lazy"></button></figure>
-  </div>
+  <h3><span class="num">02</span>Lead with how you work</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot" data-full="img/p3_now_full.jpg" aria-label="Open full screen: now"><img src="img/p3_now.jpg" alt="Highlights starting with project numbers" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p3_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p3_could.jpg" alt="Highlights starting with before and after, schemes, site, joinery, press" loading="lazy"></button></figure></div>
   <p class="note">Your Before &amp; After, Schemes, Site and Joinery highlights sit at the end of 26 circles. Put them first, so the process is seen before the project numbers.</p>
 </section>
 <section class="pair">
-  <h3><span class="num">04</span>Pin your press</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p4_now_full.jpg" aria-label="Open full screen: now"><img src="img/p4_now.jpg" alt="Grid without pinned posts" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p4_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p4_could.jpg" alt="Same grid with the Elle Decoration post pinned first" loading="lazy"></button></figure>
-  </div>
+  <h3><span class="num">03</span>Pin your press</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot" data-full="img/p4_now_full.jpg" aria-label="Open full screen: now"><img src="img/p4_now.jpg" alt="Grid without pinned posts" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p4_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p4_could.jpg" alt="Same grid with the Elle Decoration post pinned first" loading="lazy"></button></figure></div>
   <p class="note">Your bio mentions Elle Decoration, but that post sits in row five. Pinned, it is the first thing a new visitor sees.</p>
 </section>
 <section class="pair">
-  <h3><span class="num">05</span>Turn a project into a Reel</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p5_now_full.jpg" aria-label="Open full screen: now"><img src="img/p5_now.jpg" alt="Grid with the kitchen post as a carousel" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p5_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p5_could.jpg" alt="Same grid with the kitchen as a Reel with a titled cover" loading="lazy"></button></figure>
-  </div>
+  <h3><span class="num">04</span>Turn a project into a Reel</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot" data-full="img/p5_now_full.jpg" aria-label="Open full screen: now"><img src="img/p5_now.jpg" alt="Grid with the kitchen post as a carousel" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p5_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p5_could.jpg" alt="Same grid with the kitchen as a Reel with a titled cover" loading="lazy"></button></figure></div>
   <p class="note">There are no Reels in your last 12 posts. A short walk through the kitchen from 26 November can be recommended to people who don&rsquo;t follow you yet.</p>
 </section>
 <section class="pair">
-  <h3><span class="num">06</span>Close captions with an invitation</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p6_now_full.jpg" aria-label="Open full screen: now"><img src="img/p6_now.jpg" alt="Caption of the 26 November kitchen post" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p6_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p6_could.jpg" alt="Same caption with a closing invitation line" loading="lazy"></button></figure>
-  </div>
+  <h3><span class="num">05</span>Close captions with an invitation</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot" data-full="img/p6_now_full.jpg" aria-label="Open full screen: now"><img src="img/p6_now.jpg" alt="Caption of the 26 November kitchen post" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p6_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p6_could.jpg" alt="Same caption with a closing invitation line" loading="lazy"></button></figure></div>
   <p class="note">Your captions tell each story well. One closing line turns a reader into an enquiry.</p>
 </section>
 <section class="pair">
-  <h3><span class="num">07</span>Tag where you work</h3>
-  <div class="phones">
-    <figure><figcaption>Now</figcaption><button class="shot" data-full="img/p7_now_full.jpg" aria-label="Open full screen: now"><img src="img/p7_now.jpg" alt="Post header without a location" loading="lazy"></button></figure>
-    <figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p7_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p7_could.jpg" alt="Same post header with a London location" loading="lazy"></button></figure>
-  </div>
+  <h3><span class="num">06</span>Tag where you work</h3>
+  <div class="phones"><figure><figcaption>Now</figcaption><button class="shot" data-full="img/p7_now_full.jpg" aria-label="Open full screen: now"><img src="img/p7_now.jpg" alt="Post header without a location" loading="lazy"></button></figure><figure><figcaption>Could be</figcaption><button class="shot" data-full="img/p7_could_full.jpg" aria-label="Open full screen: could be"><img src="img/p7_could.jpg" alt="Same post header with a London location" loading="lazy"></button></figure></div>
   <p class="note">Only one of your last 15 posts has a location, Bath. A location on each project shows people where you work.</p>
 </section>
 <section class="make"><h2 class="pairs-h">Content I would make for you</h2><div class="mk"><div class="mk-grid"><button class="shot" data-full="img/c_grid_full.jpg" aria-label="Open full screen"><img src="img/c_grid.jpg" alt="Profile grid with two new Reel covers in the first row" loading="lazy"></button></div><p class="note">Two Reels from your own photos: the marble bathroom and your oak joinery.</p></div><div class="mk"><div class="mk-row car"><button class="tile shot" data-full="img/car1.jpg" aria-label="Open full screen"><img src="img/car1.jpg" alt="Slide 1: We didn’t rebuild this kitchen" loading="lazy"></button><button class="tile shot" data-full="img/car2.jpg" aria-label="Open full screen"><img src="img/car2.jpg" alt="Slide 2: the kitchen before" loading="lazy"></button><button class="tile shot" data-full="img/car3.jpg" aria-label="Open full screen"><img src="img/car3.jpg" alt="Slide 3: what changed" loading="lazy"></button></div><p class="note">The 26 November kitchen as a before and after, a format people save and share.</p></div><div class="mk"><div class="mk-row st"><button class="tile shot" data-full="img/st1.jpg" aria-label="Open full screen"><img src="img/st1.jpg" alt="Story 1 with a this or that poll" loading="lazy"></button><button class="tile shot" data-full="img/st2.jpg" aria-label="Open full screen"><img src="img/st2.jpg" alt="Story 2: full renovation or a refresh" loading="lazy"></button><button class="tile shot" data-full="img/st3.jpg" aria-label="Open full screen"><img src="img/st3.jpg" alt="Story 3 with an enquiry link" loading="lazy"></button></div><p class="note">Stories that start a conversation: a poll, a question, an enquiry link.</p></div></section>
-<section class="offer"><h2>What I can do for you</h2><ul><li><b>Full Instagram management</b><span>Strategy, content plan, Reels from script to edit, Stories, captions, monthly report</span></li><li><b>Growth</b><span>Full management plus Meta ads</span></li><li><b>Instagram audit and strategy</b><span>A deeper version of this page, with a plan</span></li><li><b>Launch sprint</b><span>Strategy, profile makeover and your first month plan</span></li><li><b>Reels editing</b><span>Per video, from your footage</span></li></ul><p class="after">I&rsquo;ll send pricing options that fit your goals once I hear from you.</p></section>
+<section class="offer"><h2>What I can do for you: more clients through social media</h2><ul><li><b>Client acquisition through social media</b><span>Full Instagram management, from strategy and Reels to Stories, captions and a monthly report</span></li><li><b>Growth</b><span>Full management plus Meta ads</span></li><li><b>Instagram audit and strategy</b><span>A deeper version of this page, with a plan</span></li><li><b>Launch sprint</b><span>Strategy, profile makeover and your first month plan</span></li><li><b>Reels editing</b><span>Per video, from your footage</span></li></ul><p class="after">I&rsquo;ll send pricing options that fit your goals once I hear from you.</p></section>
 <section class="cta"><p>Reply to this email and I&rsquo;ll send you a plan for your first month.</p><a class="btn" href="https://anyaserputko-dev.github.io/cv/portfolio-en.pdf" target="_blank" rel="noopener">See my portfolio</a></section>
 <p class="foot">Screens taken from your public Instagram on 29 November 2026. The &ldquo;could be&rdquo; versions are the same live screens with one change each. Examples use your own photos.</p>
 </main>
