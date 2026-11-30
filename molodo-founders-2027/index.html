@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Особисті бренди засновниць MOLODO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1C2B45;--milk:#F5F2EE;--blue:#698AA9;--box:#DCE5EE;--line:#DCD5CB;--muted:#5B6676;--white:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--milk);color:var(--navy);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.label{display:inline-block;font:600 12px/1 Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{font-size:clamp(26px,4.4vw,38px);line-height:1.15;margin-bottom:24px}
+.muted{color:var(--muted)}
+/* cover */
+.cover{padding:64px 0 48px}
+.cover h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:6px 0 18px}
+.cover h1 em{font-style:italic;color:var(--blue)}
+.cover p.lead{font-size:18px;max-width:620px}
+.duo{display:flex;gap:18px;margin-top:30px;flex-wrap:wrap}
+.who{display:flex;align-items:center;gap:12px;background:var(--white);border-radius:999px;padding:6px 18px 6px 6px}
+.who img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.who b{display:block;font-weight:600;font-size:15px}
+.who span{font-size:13px;color:var(--muted)}
+.box{background:var(--box);border-radius:20px;padding:22px 24px;margin-top:30px;font-family:Lora,serif;font-size:20px;line-height:1.4}
+/* now -> then */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--white);border-radius:20px;padding:24px}
+.card h3{font-size:22px;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.card h3 img{width:36px;height:36px;border-radius:50%}
+.card .nick{font-size:13px;color:var(--muted);margin-bottom:16px}
+.row{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.row:first-of-type{border-top:0}
+.tag{font:600 11px/1.9 Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tag.to{color:var(--blue)}
+/* roles */
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.role{border-radius:18px;padding:20px;background:var(--white)}
+.role.brand{background:var(--navy);color:var(--milk)}
+.role b{font-family:Lora,serif;font-weight:500;font-size:19px;display:block;margin-bottom:6px}
+.rule{margin-top:16px;padding:16px 20px;border-radius:16px;background:var(--box);font-size:15px}
+/* rubrics */
+.rub{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rub ol{list-style:none;counter-reset:r}
+.rub li{counter-increment:r;padding:12px 0 12px 40px;position:relative;border-top:1px solid var(--line);font-size:15px}
+.rub li:first-child{border-top:0}
+.rub li:before{content:counter(r);position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:50%;background:var(--box);font:600 13px/26px Inter;text-align:center}
+.rub li b{font-weight:600}
+.joint{margin-top:18px;background:var(--navy);color:var(--milk);border-radius:20px;padding:22px 24px}
+.joint b{font-family:Lora,serif;font-weight:500;font-size:20px}
+/* packages */
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.pack{background:var(--white);border-radius:22px;padding:26px 22px;display:flex;flex-direction:column}
+.pack.main{background:var(--navy);color:var(--milk);position:relative}
+.pack .pill{position:absolute;top:-12px;left:22px;background:var(--box);color:var(--navy);font:600 11px/1 Inter;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.pack h3{font-size:24px}
+.price{font-family:Lora,serif;font-size:40px;line-height:1;margin:14px 0 4px}
+.price small{font:500 14px Inter;opacity:.75}
+.per{font-size:13px;opacity:.75;margin-bottom:16px}
+.pack ul{list-style:none;font-size:14.5px;flex:1}
+.pack li{padding:8px 0 8px 18px;position:relative;border-top:1px solid rgba(127,140,160,.25)}
+.pack li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.pack .you{margin-top:14px;font-size:13.5px;padding:12px 14px;border-radius:12px;background:var(--milk);color:var(--navy)}
+.pack.main .you{background:rgba(245,242,238,.12);color:var(--milk)}
+.notes{margin-top:18px;font-size:14px;color:var(--muted);display:grid;gap:6px}
+/* hours */
+details{margin-top:18px;background:var(--white);border-radius:16px;padding:16px 20px}
+summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto}
+/* need */
+.need{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.need div{background:var(--white);border-radius:16px;padding:16px 18px;font-size:15px}
+.need b{display:block;font-weight:600;margin-bottom:2px}
+/* timeline */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;position:relative}
+.step{background:var(--white);border-radius:20px;padding:22px}
+.step .m{font-family:Lora,serif;font-size:26px}
+.step .s{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.step ul{list-style:none;font-size:14.5px}
+.step li{padding:7px 0;border-top:1px solid var(--line)}
+.step li:first-child{border-top:0}
+.arrow{color:var(--blue);font-size:22px;text-align:center;display:none}
+/* kpi */
+.kpi{display:grid;gap:10px}
+.k{display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:14px;background:var(--white);border-radius:16px;padding:14px 18px;font-size:14.5px;align-items:start}
+.k b{font-weight:600}
+.k .h{font:600 11px/1.6 Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block}
+/* proof */
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.proof a{display:block;background:var(--box);border-radius:18px;padding:20px;color:var(--navy);text-decoration:none;font-size:14.5px}
+.proof a b{font-family:Lora,serif;font-weight:500;font-size:19px;display:block;margin-bottom:6px}
+.proof a span{display:block;margin-top:10px;font-size:12.5px;color:var(--muted);text-decoration:underline}
+footer{padding:48px 0 64px;border-top:1px solid var(--line)}
+footer h2{margin-bottom:10px}
+footer a{color:var(--navy)}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  section{padding:40px 0}
+  .pair,.roles,.rub,.packs,.need,.steps,.proof{grid-template-columns:1fr}
+  .k{grid-template-columns:1fr;gap:4px}
+  .arrow{display:block;margin:-4px 0}
+  .pack.main{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="cover">
+  <span class="label">[ Пропозиція на 2027 ]</span>
+  <h1>Особисті бренди <em>засновниць</em> MOLODO</h1>
+  <p class="lead">Ваші сторінки показують, хто стоїть за MOLODO. Акаунт бренду показує продукт. Разом вони працюють на одні продажі: ви даєте довіру, бренд дає продукт.</p>
+  <div class="duo">
+    <div class="who"><img src="myroslava.jpg" alt="Мирослава Дронюк"><div><b>Мирослава Дронюк</b><span>@myroslava.d</span></div></div>
+    <div class="who"><img src="nadiia.jpg" alt="Надія Котвицька"><div><b>Надія Котвицька</b><span>@kotvytska_nadiia</span></div></div>
+  </div>
+  <div class="box">Старт у січні 2027. Перші 90 днів: пілот з 6 метриками нижче, після нього вирішуємо, що масштабувати.</div>
+</header>
+
+<section>
+  <span class="label">[ Зараз → у 2027 ]</span>
+  <h2>Звідки стартуємо</h2>
+  <div class="pair">
+    <div class="card">
+      <h3><img src="myroslava.jpg" alt="">Мирослава</h3>
+      <div class="nick">@myroslava.d · 1 623 підписники · 30.11.2026</div>
+      <div class="row"><span class="tag">Зараз</span><span>15 власних публікацій за 2026 рік. Пауза з 24.04 до 18.11, у листопаді 5 нових дописів.</span></div>
+      <div class="row"><span class="tag">Зараз</span><span>Найбільше відгуку на особисте: донька (151 вподобання, 33 коментарі), сходження в гори (132 і 40).</span></div>
+      <div class="row"><span class="tag to">2027</span><span>Обличчя продукту: як народжується виріб і як шовк живе у ваших звичках.</span></div>
+      <div class="row"><span class="tag to">2027</span><span>2-3 публікації щотижня без пауз, у кожної своя задача: нові люди, довіра або перехід на @molodo.me.</span></div>
+    </div>
+    <div class="card">
+      <h3><img src="nadiia.jpg" alt="">Надія</h3>
+      <div class="nick">@kotvytska_nadiia · 2 668 підписників · 30.11.2026</div>
+      <div class="row"><span class="tag">Зараз</span><span>Публікуєте регулярно: 30 власних публікацій з 10.09 по 25.11, 2-3 на тиждень, MOLODO у 8 із них.</span></div>
+      <div class="row"><span class="tag">Зараз</span><span>Найсильніше працює Мерлін: «Кототерапія» 3 544 вподобання в серпні, «Мудрість» 327 у вересні. Медіана власних дописів з вересня 36,5.</span></div>
+      <div class="row"><span class="tag to">2027</span><span>Обличчя бізнесу: рішення, цифри й гумор 7 років MOLODO.</span></div>
+      <div class="row"><span class="tag to">2027</span><span>Та сама регулярність, а кожен допис про MOLODO з персональним промокодом і переходом на @molodo.me.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="label">[ Ролі акаунтів ]</span>
+  <h2>Три акаунти, три різні ролі</h2>
+  <div class="roles">
+    <div class="role brand"><b>@molodo.me</b>Продукт, офери, відгуки, блогерки. Тут купують.</div>
+    <div class="role"><b>Мирослава</b>Як створюється виріб і як шовк живе в щоденних звичках. Тут вірять у якість.</div>
+    <div class="role"><b>Надія</b>Бізнес зсередини: рішення, цифри, команда, гумор. Тут довіряють бренду.</div>
+  </div>
+  <div class="rule">Один ролик не публікуємо окремо у двох акаунтах: у рекомендаціях Instagram залишає лише оригінал. Спільне виходить колаб-постом на 2-3 акаунти одразу. Ваші менторство й консультації лишаються вашими: MOLODO вплітаємо в історію, а не замінюємо нею.</div>
+</section>
+
+<section>
+  <span class="label">[ Рубрики ]</span>
+  <h2>З чого складається контент</h2>
+  <div class="rub">
+    <div class="card">
+      <h3>Мирослава</h3>
+      <ol>
+        <li><b>«Як народжується виріб».</b> Тканина, проби, що забракували й чому.</li>
+        <li><b>«Мої звички».</b> Ранок, сон, волосся, гори й подорожі. Шовк у кадрі без реклами.</li>
+        <li><b>«Питаєте, відповідаю».</b> Питання про шовк з коментарів і Direct MOLODO.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Надія</h3>
+      <ol>
+        <li><b>«MOLODO зсередини».</b> Рішення, цифри й помилки 7 років бізнесу.</li>
+        <li><b>«Що б я придбала в MOLODO, якби не була співвласницею».</b> Серія, яку ви почали в листопаді.</li>
+        <li><b>«Мерлін».</b> Кототерапія й мудрість від Мерліна: те, що вже збирає найбільше відгуку.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="joint"><b>Спільне: «Розмова засновниць»</b><br>Одна довга розмова на місяць. З неї рілси для трьох акаунтів, карусель і сторіз. Старт на день народження MOLODO в січні.</div>
+</section>
+
+<section>
+  <span class="label">[ Пакети ]</span>
+  <h2>Три формати співпраці</h2>
+  <div class="packs">
+    <div class="pack">
+      <h3>Присутність</h3>
+      <div class="price">$950 <small>/ міс</small></div>
+      <div class="per">за двох · одна засновниця $500</div>
+      <ul>
+        <li>2 публікації на тиждень кожній: 4 рілси і 4 каруселі на місяць</li>
+        <li>Сценарії й суфлер, тексти, обкладинки, монтаж, публікація</li>
+        <li>Теми сторіз на тиждень</li>
+        <li>1 колаб-пост з @molodo.me на місяць</li>
+        <li>Звіт місяця</li>
+      </ul>
+      <div class="you">Ваш час: 1 зйомка на місяць 1,5-2 год кожній і 15 хв на тиждень на погодження.</div>
+    </div>
+    <div class="pack main">
+      <span class="pill">Рекомендую</span>
+      <h3>Ріст</h3>
+      <div class="price">$1 750 <small>/ міс</small></div>
+      <div class="per">за двох · одна засновниця $850</div>
+      <ul>
+        <li>Усе з «Присутності»</li>
+        <li>3 публікації на тиждень кожній: 8 рілсів і 4 каруселі на місяць</li>
+        <li>2 пробні рілси на місяць, щоб тестувати теми на нову аудиторію</li>
+        <li>Сценарій сторіз на кожен день і сторітел щотижня</li>
+        <li>2 колаб-пости з @molodo.me на місяць</li>
+        <li>Персональні промокоди й мітки посилань, звіт з рішеннями</li>
+      </ul>
+      <div class="you">Ваш час: 2 зйомки на місяць по 1,5-2 год і сторіз 10-15 хв у день за готовим сценарієм.</div>
+    </div>
+    <div class="pack">
+      <h3>Обличчя бренду</h3>
+      <div class="price">$2 400 <small>/ міс</small></div>
+      <div class="per">за двох</div>
+      <ul>
+        <li>Усе з «Росту»</li>
+        <li>3-4 публікації на тиждень кожній: 10 рілсів, 4 каруселі, 4 пробні рілси</li>
+        <li>Два сторітели на тиждень кожній</li>
+        <li>«Розмова засновниць» щомісяця: рілси для трьох акаунтів</li>
+        <li>Підказки й чернетки відповідей на коментарі та Direct</li>
+        <li>Стратегічна сесія раз на квартал</li>
+      </ul>
+      <div class="you">Ваш час: 2 особисті зйомки і 1 спільна розмова на місяць, сторіз щодня.</div>
+    </div>
+  </div>
+  <div class="notes">
+    <span>Старт у січні 2027. Перший місяць у кожному пакеті включає розбір обох профілів, ролі, рубрики, шапку й актуальні.</span>
+    <span>Не входять: таргетована реклама і рекламний бюджет, виїзна зйомка з фотографом.</span>
+  </div>
+  <details>
+    <summary>Як порахована ціна: години на місяць</summary>
+    <div class="tw">
+    <table>
+      <tr><th>Робота на одну засновницю</th><th class="n">Присутність</th><th class="n">Ріст</th><th class="n">Обличчя</th></tr>
+      <tr><td>Контент-план і рубрики</td><td class="n">1,5</td><td class="n">2</td><td class="n">2,5</td></tr>
+      <tr><td>Сценарії рілсів і суфлер</td><td class="n">2</td><td class="n">5</td><td class="n">7</td></tr>
+      <tr><td>Каруселі: текст і верстка</td><td class="n">3</td><td class="n">3</td><td class="n">3</td></tr>
+      <tr><td>Монтаж рілсів</td><td class="n">3</td><td class="n">6</td><td class="n">8,5</td></tr>
+      <tr><td>Підписи й публікація</td><td class="n">1,5</td><td class="n">3</td><td class="n">3,5</td></tr>
+      <tr><td>Режисура зйомки на відеодзвінку</td><td class="n">1,5</td><td class="n">3</td><td class="n">3</td></tr>
+      <tr><td>Сторіз: теми, сценарії, сторітели</td><td class="n">1</td><td class="n">4</td><td class="n">6</td></tr>
+      <tr><td>Коментарі й Direct: підказки</td><td class="n">0</td><td class="n">0</td><td class="n">2</td></tr>
+      <tr><td>Аналітика, промокоди, звіт</td><td class="n">1</td><td class="n">2</td><td class="n">2,5</td></tr>
+      <tr><th>Разом на одну</th><th class="n">14,5</th><th class="n">28</th><th class="n">38</th></tr>
+      <tr><td>Спільне: дзвінки, колаб-пости, «Розмова засновниць», стратсесія</td><td class="n">1,5</td><td class="n">2</td><td class="n">4</td></tr>
+      <tr><th>Разом на двох</th><th class="n">30,5 год</th><th class="n">58 год</th><th class="n">80 год</th></tr>
+      <tr><td>Ставка за годину</td><td class="n">$31</td><td class="n">$30</td><td class="n">$30</td></tr>
+    </table>
+    </div>
+  </details>
+</section>
+
+<section>
+  <span class="label">[ Від вас ]</span>
+  <h2>Що потрібно від вас</h2>
+  <div class="need">
+    <div><b>Доступ до акаунтів</b>Для публікацій і статистики. Професійний акаунт «Автор», якщо ще не ввімкнений.</div>
+    <div><b>Зйомка там, де ви є</b>Телефон, суфлер і шот-лист від мене, я на відеодзвінку. Львів чи будь-яке інше місто.</div>
+    <div><b>Архів фото й відео</b>Особисті кадри, виробництво, поїздки. З нього теж робимо контент.</div>
+    <div><b>Промокоди на сайті</b>Персональний код для кожної, щоб бачити продажі з ваших сторінок.</div>
+    <div><b>Погодження за 24 год</b>Контент-план на місяць наперед, щотижня лише короткий перегляд.</div>
+    <div><b>Дзвінок раз на 2 тижні</b>30 хвилин утрьох: що спрацювало, що знімаємо далі.</div>
+  </div>
+</section>
+
+<section>
+  <span class="label">[ Перші 90 днів ]</span>
+  <h2>Січень → лютий → березень</h2>
+  <div class="steps">
+    <div class="step"><div class="s">Запуск</div><div class="m">Січень</div>
+      <ul><li>Розбір обох профілів і статистики: фіксуємо базу</li><li>Ролі, рубрики, шапка й актуальні</li><li>Перша зйомка, публікації з 2-го тижня</li><li>День народження MOLODO: колаб на три акаунти</li></ul></div>
+    <div class="arrow">↓</div>
+    <div class="step"><div class="s">Ритм</div><div class="m">Лютий</div>
+      <ul><li>Повний обсяг пакета</li><li>Пробні рілси: тестуємо 3-4 теми на нову аудиторію</li><li>Промокоди й мітки посилань рахують продажі</li><li>Сезонний привід разом з @molodo.me</li></ul></div>
+    <div class="arrow">↓</div>
+    <div class="step"><div class="s">Підсумок</div><div class="m">Березень</div>
+      <ul><li>Лишаємо 2 рубрики з найбільшою кількістю пересилань і переходів</li><li>Слабку рубрику міняємо</li><li>Звіт 90 днів: що ваші сторінки дали MOLODO</li><li>План на квітень-червень</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <span class="label">[ KPI ]</span>
+  <h2>Що міряємо</h2>
+  <div class="kpi">
+    <div class="k"><div><span class="h">Метрика</span><b>Регулярність</b></div><div><span class="h">База</span>Мирослава: 15 публікацій за 2026 рік. Надія: 2-3 на тиждень.</div><div><span class="h">Ціль</span>100% публікацій пакета вчасно</div></div>
+    <div class="k"><div><span class="h">Метрика</span><b>Підписники</b></div><div><span class="h">База</span>17-30.11: Мирослава плюс 9, Надія мінус 4</div><div><span class="h">Ціль</span>База січня + ціль у %, погоджуємо з вами в кінці січня</div></div>
+    <div class="k"><div><span class="h">Метрика</span><b>Перегляди від непідписаних</b></div><div><span class="h">База</span>Зі статистики в перший тиждень січня</div><div><span class="h">Ціль</span>База січня + ціль у %, погоджуємо з вами в кінці січня</div></div>
+    <div class="k"><div><span class="h">Метрика</span><b>Пересилання і збереження</b></div><div><span class="h">База</span>Зі статистики в перший тиждень січня</div><div><span class="h">Ціль</span>База січня + ціль у %, погоджуємо з вами в кінці січня</div></div>
+    <div class="k"><div><span class="h">Метрика</span><b>Переходи на @molodo.me</b></div><div><span class="h">База</span>Зі статистики ваших профілів у січні</div><div><span class="h">Ціль</span>База січня + ціль у %, погоджуємо з вами в кінці січня</div></div>
+    <div class="k"><div><span class="h">Метрика</span><b>Продажі з ваших сторінок</b></div><div><span class="h">База</span>Не вимірювали, промокоди запускаємо в січні</div><div><span class="h">Ціль</span>Рахуємо з першого дня, ціль після 90 днів</div></div>
+  </div>
+</section>
+
+<section>
+  <span class="label">[ Чому це працює ]</span>
+  <h2>Три приклади</h2>
+  <div class="proof">
+    <a href="https://www.glossy.co/beauty/glossy-pop-newsletter-at-65-bobbi-brown-is-a-tiktok-star-and-her-jones-road-brand-has-never-been-more-popular" target="_blank" rel="noopener"><b>Jones Road</b>Засновниця щодня відповідала відео в TikTok на питання з коментарів. За два тижні частка TikTok у виторгу бренду зросла з 2% до понад 30%.<span>Glossy, 29.04.2022</span></a>
+    <a href="https://mc.today/uk/bulo-nudno-v-dekreti-yak-chergovij-instagram-magazin-peretvorivsya-na-biznes-z-vlasnim-virobnitstvom-i-8-tis-kliyentiv-na-misyats-istoriya-kompaniyi-maritel/" target="_blank" rel="noopener"><b>Maritel, Україна</b>Білизна, піжами, шовк. Засновниця сама є обличчям бренду. Instagram давав близько 80% обороту у 2021 і близько 60% у 2023.<span>MC.today, 19.06.2023</span></a>
+    <a href="https://www.marketingbrew.com/stories/cakes-body-owned-entertainment-founder-led-marketing" target="_blank" rel="noopener"><b>Cakes Body</b>Сестри-близнючки, співзасновниці, показують, як будують бренд. Їхня теза: люди йдуть за людьми, а не за брендами.<span>Marketing Brew, 24.09.2026</span></a>
+  </div>
+</section>
+
+<footer>
+  <h2>Наступний крок</h2>
+  <p>Оберіть формат, і за тиждень після вашого рішення я підготую контент-план на січень.</p>
+  <p class="muted" style="margin-top:14px">Анна Серпутько · Telegram <a href="https://t.me/annserputko">@annserputko</a></p>
+</footer>
+
+</div>
+</body>
+</html>
